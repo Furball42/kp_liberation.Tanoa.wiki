@@ -54,6 +54,5 @@ player addHeadgear "H_HelmetB_tna_F";
 player linkItem "ItemMap";
 player linkItem "ItemCompass";
 player linkItem "ACE_Altimeter";
-player linkItem "ItemRadio";
 player linkItem "ItemGPS";
 ```
