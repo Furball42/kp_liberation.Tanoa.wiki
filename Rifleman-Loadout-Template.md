@@ -2,6 +2,7 @@ Just a couple of notes:
 * NVGs are added to the backpack
 * ACE_Altimeter instead of watch
 * Binoculars are given
+* `ItemRadio` is removed for ACRE purposes
 
 ```
 if (!local player) exitWith {};
